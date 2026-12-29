@@ -1,0 +1,32 @@
+window,weak_auctions,other_auctions,weak_mean_bp,other_mean_bp,difference_bp,low_bp,high_bp,check
+auction day,143,1180,3.28671,-0.374576,3.66129,2.52549,4.78488,main result
+next day,143,1178,-0.867133,-0.372666,-0.494467,-1.61904,0.456889,main result
+next 5 days,143,1177,-3.45455,-0.182668,-3.27188,-5.79161,-1.10862,main result
+next 20 days,143,1174,-3.11189,1.25213,-4.36402,-8.72521,-0.410691,main result
+auction day,68,594,3.58824,0.353535,3.2347,1.80047,4.90257,until Oct 2018
+next day,68,594,-0.602941,-0.814815,0.211874,-1.0251,1.48244,until Oct 2018
+next 5 days,68,594,-1.45588,-1.36364,-0.092246,-3.0068,2.71284,until Oct 2018
+next 20 days,68,594,-0.485294,-0.0740741,-0.41122,-5.31611,4.52083,until Oct 2018
+auction day,75,586,3.01333,-1.11263,4.12596,2.59192,5.70192,after Oct 2018
+next day,75,584,-1.10667,0.0770548,-1.18372,-2.7751,0.317209,after Oct 2018
+next 5 days,75,583,-5.26667,1.02058,-6.28725,-10.1482,-2.85771,after Oct 2018
+next 20 days,75,580,-5.49333,2.61034,-8.10368,-14.5702,-2.04169,after Oct 2018
+auction day,231,1092,2.49784,-0.502747,3.00058,2.05595,3.88447,looser cut-off (-0.75)
+next day,230,1091,-0.621739,-0.384968,-0.236771,-1.10434,0.527503,looser cut-off (-0.75)
+next 5 days,230,1090,-2.3087,-0.163303,-2.14539,-4.16285,-0.350862,looser cut-off (-0.75)
+next 20 days,230,1087,-2.41304,1.45354,-3.86659,-7.27096,-0.76268,looser cut-off (-0.75)
+auction day,85,1238,4.02353,-0.253635,4.27716,2.61682,5.9399,stricter cut-off (-1.25)
+next day,85,1236,-0.952941,-0.389968,-0.562974,-2.20054,0.849059,stricter cut-off (-1.25)
+next 5 days,85,1235,-5.30588,-0.208907,-5.09698,-8.10237,-1.80094,stricter cut-off (-1.25)
+next 20 days,85,1232,-6.8,1.30114,-8.10114,-12.6626,-3.33404,stricter cut-off (-1.25)
+auction day,63,557,3.01587,-0.385996,3.40187,1.88979,4.9866,short maturities (2 to 5 years)
+next day,63,555,-0.809524,-0.118919,-0.690605,-2.34111,0.96153,short maturities (2 to 5 years)
+next 5 days,63,555,-6.39683,0.0972973,-6.49412,-10.4366,-2.40053,short maturities (2 to 5 years)
+next 20 days,63,554,-3.60317,1.81949,-5.42267,-11.5624,1.56748,short maturities (2 to 5 years)
+auction day,80,623,3.5,-0.364366,3.86437,2.42375,5.44442,long maturities (7 to 30 years)
+next day,80,623,-0.9125,-0.598716,-0.313784,-2.10392,1.02495,long maturities (7 to 30 years)
+next 5 days,80,622,-1.1375,-0.432476,-0.705024,-4.12922,2.37642,long maturities (7 to 30 years)
+next 20 days,80,620,-2.725,0.745161,-3.47016,-9.60775,2.57164,long maturities (7 to 30 years)
+next day,143,,-0.867133,0.127622,-0.994755,-1.91106,-0.0725341,against ordinary days with a similar move
+next 5 days,143,,-3.45455,0.512587,-3.96713,-6.49748,-1.63774,against ordinary days with a similar move
+next 20 days,143,,-3.11189,1.1951,-4.30699,-8.73504,-0.171919,against ordinary days with a similar move

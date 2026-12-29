@@ -1,0 +1,2 @@
+cusip,auction_date,reopening,offering_amount,bid_to_cover,high_yield,median_yield,competitive_accepted,dealer_accepted,direct_accepted,indirect_accepted,tenor,source
+91282CSE2,2026-12-29,False,4.4e+10,,,,,,,,7,direct

@@ -1,0 +1,13 @@
+period,method,auctions,typical_error,improvement,low,high,rank_correlation,chosen
+choosing,past average,505,0.68998,0,0,0,-0.0188573,False
+choosing,always normal,505,0.683479,0.0214941,-0.00386912,0.0462784,,False
+choosing,same as last time,505,0.990533,-0.949799,-1.2765,-0.68419,-0.00931099,False
+choosing,ridge regression,505,0.673832,0.0402104,0.000974262,0.0761791,0.126087,True
+choosing,random forest,505,0.67443,0.034075,-0.00340988,0.0716707,0.126533,False
+choosing,gradient boosting,505,0.684113,0.0238131,-0.0298835,0.0763005,0.142865,False
+final test,past average,499,0.728527,0,0,0,-0.0403202,False
+final test,always normal,499,0.736688,-0.0134804,-0.0293255,0.00247213,,False
+final test,same as last time,499,1.01677,-0.842471,-1.10739,-0.637903,0.0848169,False
+final test,ridge regression,499,0.722873,0.0310107,-0.000963858,0.0619398,0.165247,True
+final test,random forest,499,0.727485,0.0105317,-0.0214298,0.0419447,0.107451,False
+final test,gradient boosting,499,0.727617,0.0125236,-0.0265431,0.0486075,0.152231,False
