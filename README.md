@@ -37,6 +37,23 @@ To download the latest data, which takes under a minute and needs no API key:
 auctions refresh
 ```
 
+## Run it with Docker
+
+This starts the API and the dashboard together. You need Docker, but not Python.
+
+```
+docker compose up --build -d
+```
+
+Open the dashboard at http://localhost:8501. It shows the sample data until you download the latest:
+
+```
+docker compose run --rm api auctions refresh
+```
+
+The results are kept in a Docker volume, so they survive restarts and rebuilds.
+`docker compose down` stops everything, and adding `-v` also deletes the saved results.
+
 ## How it fits together
 
 ```
@@ -59,10 +76,11 @@ n8n (schedule) -> API -> download -> check -> score -> study and forecast -> Duc
 
 ## Run it on a schedule with n8n
 
-1. Start the API with `auctions serve`.
+1. Start the API with `auctions serve`, or with Docker as shown above.
 2. In n8n, import `n8n/treasury_auctions.json`.
 3. Open the **Settings** node and paste a Discord webhook URL. If n8n runs in Docker, also change
-   `api_url` to `http://host.docker.internal:8000` and start the API with `--host 0.0.0.0`.
+   `api_url` to `http://host.docker.internal:8000`. If the API itself isn't in Docker, start it with
+   `--host 0.0.0.0` too.
 4. Run it once by hand, then activate it.
 
 It runs at 7 pm New York time on weekdays. Each new weak auction sends one alert, Fridays send a
