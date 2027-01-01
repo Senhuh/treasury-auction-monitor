@@ -1,0 +1,54 @@
+name: treasury-auctions
+
+services:
+  api:
+    build: .
+    image: treasury-auctions
+    restart: unless-stopped
+    environment:
+      AUCTIONS_API_KEY: ${AUCTIONS_API_KEY:-}
+    volumes:
+      - auction-data:/data
+    # Only this computer can reach it. Set AUCTIONS_API_KEY before opening it up.
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - |
+          import os, urllib.request as web
+          key = {"X-API-Key": os.getenv("AUCTIONS_API_KEY", "")}
+          web.urlopen(web.Request("http://127.0.0.1:8000/health", headers=key), timeout=5)
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+
+  dashboard:
+    image: treasury-auctions
+    restart: unless-stopped
+    command:
+      - streamlit
+      - run
+      - app/dashboard.py
+      - --server.address=0.0.0.0
+      - --server.headless=true
+    depends_on:
+      - api
+    volumes:
+      - auction-data:/data:ro
+    ports:
+      - "127.0.0.1:8501:8501"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request as web; web.urlopen("http://127.0.0.1:8501/_stcore/health", timeout=5)
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+
+volumes:
+  auction-data:

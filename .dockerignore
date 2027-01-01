@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+.env
+.env.*
+**/__pycache__
+**/*.egg-info
+.pytest_cache
+.ruff_cache
+data/*
+!data/sample
+docs/*.png
+n8n
+tests
+Dockerfile
+compose.yml
